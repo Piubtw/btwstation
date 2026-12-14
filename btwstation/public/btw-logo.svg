@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 112" fill="#fff">
+  <title>BTW</title>
+  <defs>
+    <mask id="cuts">
+      <path fill="#fff" d="M0 0h300v112H0z"/>
+      <path fill="#000" d="m9 24 17-3v3l-17 3zm52 64 22-3v3l-22 3zm56-69 18-2v3l-18 2zm29 64 14-2v3l-14 2zm65-58 16-2v3l-16 2zm45 62 19-3v3l-19 3z"/>
+    </mask>
+  </defs>
+  <g mask="url(#cuts)">
+    <path fill-rule="evenodd" d="M8 12h47c25 0 37 10 37 25 0 10-5 17-14 21 12 4 18 12 18 23 0 17-14 27-39 27H8Zm26 21v16h19c8 0 12-3 12-8s-4-8-12-8Zm0 36v18h21c9 0 14-3 14-9s-5-9-14-9Z"/>
+    <path d="M101 12h88v24h-31v72h-27V36h-30ZM192 12h27l10 58 13-43h20l13 43 9-58h16l-17 96h-23l-13-42-13 42h-23Z"/>
+    <path d="m25 9 15-3v8H25Zm111-3 16-3v12h-16Zm145 4 12-3v10h-12ZM47 104h13v7l-13 1Zm219 0h12v7l-12 1Z"/>
+  </g>
+</svg>
