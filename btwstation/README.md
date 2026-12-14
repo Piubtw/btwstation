@@ -3,7 +3,6 @@
 O projeto Vite fica em `btwstation/`. Para iniciar o servidor local, execute
 
 ```sh
-cd btwstation
 npm ci
 npm run dev
 ```
